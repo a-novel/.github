@@ -4,11 +4,12 @@
 built on [`a-novel-kit`](https://github.com/a-novel-kit), the platform of shared libraries and tooling.
 Set up your machine with the [developer guide](https://a-novel-kit.github.io/stack/) first.
 
-- **[Taxonomy](docs/taxonomy.md)** is the product's vocabulary and architecture.
-- **[The board lifecycle](https://github.com/a-novel-kit/.github/blob/master/docs/board-lifecycle.md)**
-  is how work is planned, tracked, landed and released. Both organizations run it.
-- **[The platform taxonomy](https://github.com/a-novel-kit/.github/blob/master/docs/taxonomy.md)**
-  covers the libraries and tooling the product is built on.
+- **[Architecture](https://a-novel-kit.github.io/stack/architecture/)** covers the repository kinds,
+  the libraries and tooling the product is built on, and how they are versioned.
+- **[Services](https://a-novel-kit.github.io/stack/architecture/services)** is the backend's
+  vocabulary and architecture.
+- **[The board](https://a-novel-kit.github.io/stack/process/board)** is how work is planned,
+  tracked, landed and released. Both organizations run it.
 
 Each repository adds its own `CONTRIBUTING.md`.
 
